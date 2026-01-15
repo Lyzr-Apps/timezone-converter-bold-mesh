@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input",
+      "position": {
+        "x": 100,
+        "y": 200
+      }
+    },
+    {
+      "id": "timezone_converter_agent",
+      "type": "Agent",
+      "label": "Timezone Converter Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69684f9bf038ff7259fe2fdd",
+      "position": {
+        "x": 400,
+        "y": 200
+      }
+    },
+    {
+      "id": "conversion_output",
+      "type": "Output",
+      "label": "Conversion Results",
+      "nodeCategory": "end",
+      "position": {
+        "x": 700,
+        "y": 200
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "timezone_converter_agent"
+    },
+    {
+      "source": "timezone_converter_agent",
+      "target": "conversion_output"
+    }
+  ]
+}

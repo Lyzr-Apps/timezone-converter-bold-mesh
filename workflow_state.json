@@ -1,0 +1,53 @@
+{
+  "workflow_type": "single_agent",
+  "agents": [
+    {
+      "agent_id": "69684f9bf038ff7259fe2fdd",
+      "agent_name": "Timezone Converter Agent",
+      "agent_type": "Single",
+      "node_id": "timezone_converter_agent",
+      "status": "active",
+      "configuration": {
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.2,
+        "top_p": 1,
+        "tools": ["Gmail (GMAIL_FETCH_EMAILS)"],
+        "triggers": ["Convert button on Converter Tab", "Scan Emails button on Email Scanner Tab"]
+      }
+    }
+  ],
+  "workflow_nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "timezone_converter_agent",
+      "type": "Agent",
+      "label": "Timezone Converter Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69684f9bf038ff7259fe2fdd"
+    },
+    {
+      "id": "conversion_output",
+      "type": "Output",
+      "label": "Conversion Results",
+      "nodeCategory": "end"
+    }
+  ],
+  "workflow_edges": [
+    {
+      "source": "user_input",
+      "target": "timezone_converter_agent"
+    },
+    {
+      "source": "timezone_converter_agent",
+      "target": "conversion_output"
+    }
+  ],
+  "created_at": "2026-01-15T00:00:00Z",
+  "last_updated": "2026-01-15T00:00:00Z"
+}

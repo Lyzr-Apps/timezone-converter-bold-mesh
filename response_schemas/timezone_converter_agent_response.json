@@ -1,0 +1,65 @@
+{
+  "agent_name": "Timezone Converter Agent",
+  "agent_id": "69684f9bf038ff7259fe2fdd",
+  "agent_purpose": "parser",
+  "description": "Returns timezone conversion results for manual conversions or email-scanned time mentions with detected times converted to target timezone",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "conversion_type": "string",
+      "conversions": [
+        "any"
+      ],
+      "email_context": {
+        "emails_scanned": "number",
+        "times_found": "number",
+        "email_subjects": [
+          "any"
+        ]
+      },
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "conversion_type": "email_scan",
+      "conversions": [],
+      "email_context": {
+        "emails_scanned": 0,
+        "times_found": 0,
+        "email_subjects": []
+      },
+      "summary": "Unable to scan emails for time mentions due to an internal error with the Gmail fetch operation."
+    },
+    "metadata": {
+      "agent_name": "Timezone Converter Agent",
+      "timestamp": "2024-06-14T23:42:01Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-15T02:24:25.845794",
+  "test_message_used": "Parse this sample text for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "conversion_type": "email_scan",
+      "conversions": [],
+      "email_context": {
+        "emails_scanned": 0,
+        "times_found": 0,
+        "email_subjects": []
+      },
+      "summary": "Unable to scan emails for time mentions due to an internal error with the Gmail fetch operation."
+    },
+    "metadata": {
+      "agent_name": "Timezone Converter Agent",
+      "timestamp": "2024-06-14T23:42:01Z"
+    }
+  },
+  "test_passed": true
+}

@@ -1,0 +1,27 @@
+{
+  "agent_name": "Timezone Converter Agent",
+  "agent_id": "69684f9bf038ff7259fe2fdd",
+  "test_message": "Scan my recent emails for time mentions and convert to PST timezone",
+  "expected_purpose": "converter",
+  "timestamp": "2026-01-15T02:24:25.844125",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "conversion_type": "email_scan",
+      "conversions": [],
+      "email_context": {
+        "emails_scanned": 0,
+        "times_found": 0,
+        "email_subjects": []
+      },
+      "summary": "Unable to scan emails for time mentions due to an internal error with the Gmail fetch operation."
+    },
+    "metadata": {
+      "agent_name": "Timezone Converter Agent",
+      "timestamp": "2024-06-14T23:42:01Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"conversion_type\": \"email_scan\",\n    \"conversions\": [],\n    \"email_context\": {\n      \"emails_scanned\": 0,\n      \"times_found\": 0,\n      \"email_subjects\": []\n    },\n    \"summary\": \"Unable to scan emails for time mentions due to an internal error with the Gmail fetch operation.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Timezone Converter Agent\",\n    \"timestamp\": \"2024-06-14T23:42:01Z\"\n  }\n}"
+}
